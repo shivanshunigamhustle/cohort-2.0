@@ -1,0 +1,100 @@
+*{
+    margin: 0;
+    padding: 0;
+   
+    box-sizing: border-box;
+    
+     /* background-color: black; */
+    
+}
+   
+  
+html,body{
+    height: 100%;
+    width: 100%;
+}
+@font-face {
+    font-family: hello;
+    src: url(./HelveticaNowDisplay-BoldIta.ttf);
+}
+#main{
+    width: 100%;
+    height: 100%;
+  
+
+}
+#nav{
+    display: flex;
+    justify-content: space-evenly;
+    padding: 10px 70px;
+  
+}
+#nav a{
+    color: black;
+    text-decoration: none;
+    font-size: 25px;
+      margin-right :50px;
+}
+#main >h1{
+    font-family: hello;
+    font-size: 250px;
+    font-weight: 400px;
+    text-align: center;
+
+}
+#btmleft{
+    width: 350px;
+    position: absolute;
+    bottom:10%;
+    left:5%;
+}
+#btmleft h3{
+    font-size: 20px;
+    font-weight: 18px;
+}
+#btmleft p{
+    font-size: 18px;
+}
+#btmleft h4{
+    margin-top: 20px;
+}
+#bottombar{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    padding: 20px 70px;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+}
+#bottombar a{
+    text-decoration: none;
+    color: black;
+    font-size: 25px;
+    font-weight: 100;
+}
+#main>img{
+    position: absolute;
+    height: 350px;
+}
+#main #first{
+    height: 400px;
+    top: 40%;
+    left: 55%;
+}
+#main #second{
+    height: 400px;
+    top: 50%;
+    left: 35%;
+}
+#main #third{
+    height: 400px;
+    top: 50%;
+    left: 75%;
+}
+footer{
+    height: 10px;
+    width: 100%;
+  background: linear-gradient(skyblue,black);
+
+}
